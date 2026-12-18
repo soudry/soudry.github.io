@@ -1,3 +1,10 @@
+- name: Matan Tsipori
+  photo: MatanTsipory.jpg
+  info: MSc student
+  number_educ: 2
+  education2: <a href="https://www.linkedin.com/in/matan-tsipory-77a2b985/">LinkedIn</a>
+
+
 - name: Edward Moroshko
   photo: edward1.jpg
   number_educ: 2
@@ -8,27 +15,27 @@
   photo: elads1.JPG
   number_educ: 2
   education2:  <a href="https://eladhoffer.github.io/">Homepage</a>
-  info: PhD 
+  info: PhD student
 
 - name: Itay Golan 
   photo: itayg.JPG
   number_educ: 2
   education2: <a href="https://www.linkedin.com/in/golanitay/">Linkedin</a>
-  info: MSc 
+  info: MSc student
  
 
 - name: Brian Chmiel
   photo: brianc.JPG
   number_educ: 2
   education2: <a href="https://scholar.google.co.il/citations?user=2U8VtKsAAAAJ&hl=en">Scholar</a>
-  info: PhD (Shared PhD student with <a href="https://bron.cs.technion.ac.il/"> Alex Bronstein</a>)
+  info: PhD student (Shared PhD student with <a href="https://bron.cs.technion.ac.il/"> Alex Bronstein</a>)
   
 
 - name: Itay Hubara 
   photo: itayh.jpeg
   number_educ: 2
   education2:  <a href="https://scholar.google.co.il/citations?user=dyYryZYAAAAJ&hl=iw">Scholar</a>
-  info: PhD 
+  info: PhD student
  
 - name: Alon Brutzkus 
   photo: alonb.JPG
@@ -38,7 +45,7 @@
   
 - name: Liad Ben-Uri 
   photo: dummyface.jpg
-  info: MSc 
+  info: MSc student
   number_educ: 2
   education2: <a href="https://www.linkedin.com/in/liad-ben-uri-58a034167">Linkedin</a> 
 

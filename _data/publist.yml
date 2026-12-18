@@ -36,10 +36,10 @@
   authors: E. Kinderman, E. Hoffer, Y. Blau, B. Chmiel, R. Banner, **D. Soudry**, B. Ginsburg
   link:
     url: https://arxiv.org/abs/2610.08463v1
-    display:  arxiv
+    display:  ICLR 2027
   highlight: 0
-  RefPro: 0
-  Preprint: 1
+  RefPro: 1
+  Preprint: 0
   JourPap: 0 
   RefAbs: 0
   Notes: 0
